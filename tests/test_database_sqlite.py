@@ -244,15 +244,11 @@ def test_methods_roundtrip(tmp_path):
 
 def test_factory_by_env(tmp_path, monkeypatch):
     monkeypatch.setenv("BOT_TOKEN", "x")
-    monkeypatch.setenv("DB_BACKEND", "sqlite")
+    monkeypatch.setenv("DB_BACKEND", "postgres")  # leftover variable is ignored
     monkeypatch.setenv("GRATITUDE_DB", str(tmp_path / "f.sqlite"))
     monkeypatch.delenv("DATABASE_URL", raising=False)
     monkeypatch.setattr("dotenv.load_dotenv", lambda *a, **k: False)
     sys.modules.pop("config", None)
     db = database.Database()
     assert isinstance(db, database.SqliteDatabase) and db.path == str(tmp_path / "f.sqlite")
-    monkeypatch.setenv("DB_BACKEND", "postgres")
-    monkeypatch.setenv("DATABASE_URL", "postgresql://unused")
-    sys.modules.pop("config", None)
-    assert isinstance(database.Database(), database.PostgresDatabase)
     sys.modules.pop("config", None)
