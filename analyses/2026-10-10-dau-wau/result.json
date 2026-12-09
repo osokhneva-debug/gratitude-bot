@@ -1,0 +1,169 @@
+{
+ "as_of": "2026-10-10",
+ "db_snapshot": "gratitude-2026-10-10.sqlite",
+ "total_users": 163,
+ "total_entries": 2423,
+ "users_with_any_entry_ever": 100,
+ "dau_window": [
+  "2026-09-26",
+  "2026-10-09"
+ ],
+ "dau_strict_mean": 3.79,
+ "dau_strict_median": 3.5,
+ "dau_broad_mean": 3.86,
+ "dau_broad_median": 4.0,
+ "wau_window": [
+  "2026-10-03",
+  "2026-10-09"
+ ],
+ "wau_strict": 7,
+ "wau_broad": 8,
+ "wau_strict_user_ids": [
+  102101400,
+  137880245,
+  370066447,
+  610946873,
+  1414222182,
+  5297323642,
+  7723767489
+ ],
+ "wau_broad_user_ids": [
+  102101400,
+  137880245,
+  370066447,
+  610946873,
+  1414222182,
+  5221670636,
+  5297323642,
+  7723767489
+ ],
+ "mau30_strict": 14,
+ "days": [
+  {
+   "date": "2026-09-26",
+   "dau_strict": 4,
+   "dau_broad": 4,
+   "entries_rows": 4,
+   "new_users": 0,
+   "sent_to_others": 0,
+   "journal_updates": null
+  },
+  {
+   "date": "2026-09-27",
+   "dau_strict": 6,
+   "dau_broad": 6,
+   "entries_rows": 6,
+   "new_users": 0,
+   "sent_to_others": 0,
+   "journal_updates": null
+  },
+  {
+   "date": "2026-09-28",
+   "dau_strict": 2,
+   "dau_broad": 2,
+   "entries_rows": 2,
+   "new_users": 0,
+   "sent_to_others": 0,
+   "journal_updates": null
+  },
+  {
+   "date": "2026-09-29",
+   "dau_strict": 6,
+   "dau_broad": 6,
+   "entries_rows": 6,
+   "new_users": 0,
+   "sent_to_others": 0,
+   "journal_updates": null
+  },
+  {
+   "date": "2026-09-30",
+   "dau_strict": 3,
+   "dau_broad": 3,
+   "entries_rows": 3,
+   "new_users": 0,
+   "sent_to_others": 0,
+   "journal_updates": null
+  },
+  {
+   "date": "2026-10-01",
+   "dau_strict": 6,
+   "dau_broad": 6,
+   "entries_rows": 6,
+   "new_users": 0,
+   "sent_to_others": 0,
+   "journal_updates": null
+  },
+  {
+   "date": "2026-10-02",
+   "dau_strict": 5,
+   "dau_broad": 5,
+   "entries_rows": 5,
+   "new_users": 0,
+   "sent_to_others": 0,
+   "journal_updates": null
+  },
+  {
+   "date": "2026-10-03",
+   "dau_strict": 3,
+   "dau_broad": 3,
+   "entries_rows": 3,
+   "new_users": 0,
+   "sent_to_others": 0,
+   "journal_updates": 1
+  },
+  {
+   "date": "2026-10-04",
+   "dau_strict": 3,
+   "dau_broad": 4,
+   "entries_rows": 3,
+   "new_users": 1,
+   "sent_to_others": 0,
+   "journal_updates": 17
+  },
+  {
+   "date": "2026-10-05",
+   "dau_strict": 2,
+   "dau_broad": 2,
+   "entries_rows": 2,
+   "new_users": 0,
+   "sent_to_others": 0,
+   "journal_updates": 4
+  },
+  {
+   "date": "2026-10-06",
+   "dau_strict": 4,
+   "dau_broad": 4,
+   "entries_rows": 4,
+   "new_users": 0,
+   "sent_to_others": 0,
+   "journal_updates": 10
+  },
+  {
+   "date": "2026-10-07",
+   "dau_strict": 5,
+   "dau_broad": 5,
+   "entries_rows": 5,
+   "new_users": 0,
+   "sent_to_others": 0,
+   "journal_updates": 10
+  },
+  {
+   "date": "2026-10-08",
+   "dau_strict": 2,
+   "dau_broad": 2,
+   "entries_rows": 2,
+   "new_users": 0,
+   "sent_to_others": 0,
+   "journal_updates": 5
+  },
+  {
+   "date": "2026-10-09",
+   "dau_strict": 2,
+   "dau_broad": 2,
+   "entries_rows": 2,
+   "new_users": 0,
+   "sent_to_others": 0,
+   "journal_updates": 4
+  }
+ ]
+}
